@@ -123,8 +123,8 @@ https://d3k3xxewhm1my2.cloudfront.net/playlist.m3u8
 https://amg00453-reuters-amg00453c1-xumo-us-2073.playouts.now.amagi.tv/reuters-reuters-hls/playlist.m3u8
 #EXTINF:-1 tvg-country="RU" tvg-logo="https://th.bing.com/th/id/OIP.5omfavuAPIbPNMmQu-MwpQHaHa?rs=1&pid=ImgDetMain" group-title="General",RT Documentary
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-logo="https://th.bing.com/th/id/OIP.5omfavuAPIbPNMmQu-MwpQHaHa?rs=1&pid=ImgDetMain" group-title="News",RT News
-https://1a-1791.com/live/hr6yv36f/slot-4/mxtm-wdfe/chunklist.m3u8
+#EXTINF:-1 tvg-country="RU" tvg-logo="https://th.bing.com/th/id/OIP.5omfavuAPIbPNMmQu-MwpQHaHa?rs=1&pid=ImgDetMain" group-title="News",RT India
+https://rt-india.rttv.com/dvr/rtindia/playlist.m3u8
 #EXTINF:-1 tvg-country="ZA" tvg-logo="https://variety.com/wp-content/uploads/2016/07/sabc-south-african-broadcasting-corporation-logo.jpg" group-title="News",SABC News
 https://sabconetanw.cdn.mangomolo.com/news/smil:news.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8
 #EXTINF:-1 tvg-country="US" tvg-logo="https://mma.prnewswire.com/media/1910324/Scripps_News_Logo.jpg?p=facebook" group-title="News",Scripps News
