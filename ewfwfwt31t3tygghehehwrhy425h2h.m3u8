@@ -61,8 +61,6 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951387/hls/playlist.m3u8?ads.xumo_c
 http://cord-cutter.net:8080/ajE2Cx/422449/1817
 #EXTINF:-1 tvg-country="EU" tvg-logo="https://i.pinimg.com/736x/a1/99/74/a19974ce222a14ccfa0f26b47013c5e0.jpg" group-title="General",Discovery Channel
 http://pfnwl2av.lunexas.top/iptv/PDS2THE2VHU8NZ/227/index.m3u8
-#EXTINF:-1 tvg-country="EU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6d/SCI-network-logo-192x192-v2.png" group-title="General",Discovery Science
-https://tinyurl.com/aleks-u-romki-40/9326/index.m3u8
 #EXTINF:-1 tvg-country="DE" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nPvbgitFH84mRDbtNuEqzL1z4yRpGh4t95znXG_SLDlwdS=s176-c-k-c0x00ffffff-no-rj" group-title="News",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-country="EU" tvg-logo="https://media-s3-us-east-1.ceros.com/euronews/images/2022/01/25/6bf04681b9cd47c6f4ec14440f49a78b/logo-euronews-stacked-white-on-blue-rgb-01.png" group-title="News",Euronews
@@ -71,8 +69,6 @@ https://jmp2.uk/rok-dafd06b712a35fbe9935d4c04c2e8b53.m3u8
 https://fashiontv-fashiontv-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-logo="https://play-lh.googleusercontent.com/SO05Jsh-ONrtRXa_5eOa15AzjrFCKNNPKlBMK1Prv_-meYXAV5F5eK15iJTGbY2ULBM" group-title="General",Fashion TV UHD
 https://fash2043.cloudycdn.services/slive/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8
-#EXTINF:-1 tvg-country="RU" tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/food-network-3-logo-png-transparent.png" group-title="General",Food Network
-http://czsnah5d.otttv.pw/iptv/NNTHC9TRM3FTKLEZ7VCSSCKY/2419/index.m3u8
 #EXTINF:-1 tvg-country="US" tvg-logo="https://freelogopng.com/images/all_img/1684130562Fox_News_Channel_logo_PNG.png" group-title="News",Fox News
 http://t49rvy2n.ottclub.xyz/iptv/VAU8656NGQ3EH65RVBWZ85PF/31915/index.m3u8
 #EXTINF:-1 tvg-country="FR" tvg-logo="https://th.bing.com/th/id/OIP.PvDLy0KxPgO342J6ASzjTAAAAA?rs=1&pid=ImgDetMain" group-title="News",France 24
@@ -89,6 +85,8 @@ http://z9ctqk3u.lunexas.top/iptv/HSFAZ4ZQPNEK2V2BUWZ5BZ2K/9322/index.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/U3PFTYPG76MSLWDDT2ZW8A6H/19185/index.m3u8
 #EXTINF:-1 tvg-country="KR" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nYneSzNh7_fxCLOOkFxVaMDd55aFmPFY9NvFb_i-R8EKjE=s900-c-k-c0x00ffffff-no-rj" group-title="General",KBS World
 https://s07.watcher.uz/170/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6NDQ3MzUzLCJsb2dpbiI6InR2LTQ0NzM1MyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNzUyNDAzNDM2fQ.tf_qQXH-Bv0TZXdTuK5CJmQIjPTMfNvk0W2WCt1zzQg:20
+#EXTINF:-1 tvg-country="KR" tvg-logo="https://yt3.googleusercontent.com/wJHZ39BVqwhP7UfSBlH1e_azxndBjsyar9fx8Z2n9kRkfHlInKmArMTCakIk3B7_3gCHA1X4Gg=s900-c-k-c0x00ffffff-no-rj" group-title="General",K Food by CJ ENM
+https://dmxcualdgbo80.cloudfront.net/b2c874a8_68b3_49cb_9435_0264a4d32e4a/hls/1080p/chunklist.m3u8
 #EXTINF:-1 tvg-country="US" tvg-logo="https://th.bing.com/th/id/OIP.O3tgIMIKBLh3iYyNvx69hwAAAA?rs=1&pid=ImgDetMain" group-title="News",LiveNOW from FOX
 https://jmp2.uk/rok-f9c0d48b540a55dcb98b04d2cc8abf25.m3u8
 #EXTINF:-1 tvg-country="CA" tvg-logo="https://satinfo24.pl/wp-content/uploads/2021/12/Love-Nature-4K_Love-Nature-4K.png" group-title="General",Love Nature 4K
